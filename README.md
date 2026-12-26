@@ -6,13 +6,14 @@
 Задание 1
 
 
-<img width="610" height="397" alt="image" src="https://github.com/user-attachments/assets/d29991a2-7361-421c-b65e-defb2103ab2a" />
+<img width="1324" height="850" alt="image" src="https://github.com/user-attachments/assets/2c5701ca-e3c7-4c81-95bd-2bcd9d99cdbc" />
 
 
 Задание 2
 
 
-<img width="634" height="758" alt="image" src="https://github.com/user-attachments/assets/b926a25a-2192-4412-9a87-2dd5a58535d4" />
+<img width="1570" height="572" alt="image" src="https://github.com/user-attachments/assets/2384205a-a674-489d-8526-e607c48df629" />
+
 
 
 Задание 3 
@@ -20,11 +21,11 @@
 
 Выбираем наш и видим, что ок, логи отобразились
 
+<img width="1557" height="501" alt="image" src="https://github.com/user-attachments/assets/fcc4adfe-b105-4ae1-9581-7c1eda1a27c1" />
 
-<img width="773" height="261" alt="image" src="https://github.com/user-attachments/assets/f4f330a9-9226-43f5-a4ce-51785f44709d" />
 
 
 Задание 4
 
 
-<img width="1246" height="252" alt="image" src="https://github.com/user-attachments/assets/e8aafcaa-336e-488f-aeaa-5445b351bff2" />
+<img width="1700" height="422" alt="image" src="https://github.com/user-attachments/assets/61a3f0fb-3fe6-440b-9e1d-7fbe57a93adc" />
